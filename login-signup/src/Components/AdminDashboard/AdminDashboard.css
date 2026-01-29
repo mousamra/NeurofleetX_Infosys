@@ -1,0 +1,121 @@
+/* ===========================
+   ADMIN DASHBOARD CONTAINER
+=========================== */
+.dashboard-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  color: #f8fafc;
+  padding: 40px 5%;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===========================
+   BACK BUTTON
+=========================== */
+.back-btn {
+  margin-bottom: 30px;
+  padding: 8px 18px;
+  background: transparent;
+  border: 2px solid #6366f1;
+  color: #c7d2fe;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  background: #6366f1;
+  color: #ffffff;
+  transform: translateX(-4px);
+}
+
+/* ===========================
+   HEADINGS
+=========================== */
+.welcome-text {
+  font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.dashboard-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.dashboard-sub {
+  color: #cbd5e1;
+  margin-bottom: 35px;
+  font-size: 15px;
+}
+
+/* ===========================
+   GRID LAYOUT
+=========================== */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+/* ===========================
+   DASH CARDS
+=========================== */
+.dash-card {
+  background: rgba(255, 255, 255, 0.06);
+  padding: 24px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(8px);
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.dash-card:hover {
+  transform: translateY(-6px);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* ===========================
+   ICON & VALUE
+=========================== */
+.icon {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.value {
+  font-size: 26px;
+  font-weight: 800;
+  margin-top: 8px;
+}
+
+/* ===========================
+   BORDER COLORS (STATUS)
+=========================== */
+.border-blue {
+  border-color: #4aa3ff;
+}
+
+.border-purple {
+  border-color: #b184ff;
+}
+
+.border-red {
+  border-color: #ff6b6b;
+}
+
+.border-green {
+  border-color: #7bff9e;
+}
+
+.border-orange {
+  border-color: #ffb86c;
+}
+
+.border-gold {
+  border-color: #ffe066;
+}

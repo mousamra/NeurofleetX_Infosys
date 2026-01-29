@@ -1,0 +1,107 @@
+
+.dashboard-container {
+  min-height: 100vh;
+  background: #091529;   
+  padding: 40px 5%;
+  color: white;
+}
+
+.welcome-text {
+  font-size: 40px;
+  font-weight: 800;
+  color: white;
+}
+
+.dashboard-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-top: 5px;
+  color: white;
+}
+
+.dashboard-sub {
+  color: #cbd6e6;
+  font-size: 17px;
+  margin-bottom: 25px;
+}
+
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+
+.dash-card {
+  background: rgba(255,255,255,0.06);
+  padding: 22px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.2);
+  backdrop-filter: blur(6px);
+  transition: 0.3s ease;
+  position: relative;
+}
+
+.dash-card:hover {
+  background: rgba(255,255,255,0.12);
+  transform: translateY(-6px);
+}
+
+.icon {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+
+.dash-card h3 {
+  font-size: 18px;
+  color: #dce6ff;
+  font-weight: 600;
+}
+
+.value {
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 4px;
+  color: #ffffff;
+}
+
+
+.border-blue { border-color: #4aa3ff; }
+.border-green { border-color: #7bff9e; }
+.border-purple { border-color: #b184ff; }
+.border-red { border-color: #ff6b6b; }
+.border-orange { border-color: #ffb86c; }
+.border-gold { border-color: #ffe066; }
+/* ASSIGNED ROUTE BOX */
+.active-trip-box {
+  margin-top: 40px;
+  padding: 22px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.active-trip-box h3 {
+  margin-bottom: 12px;
+  color: #f8fafc;
+}
+
+.trip-details p {
+  margin: 6px 0;
+  color: #e5e7eb;
+}
+
+.trip-details small {
+  color: #9ca3af;
+}
+
+.status.running {
+  color: #38bdf8;
+  font-weight: 600;
+}
+
+.no-trip {
+  color: #9ca3af;
+}
